@@ -5,7 +5,7 @@ import {
   last90Days,
   lastNDays,
   calcStreak,
-} from "../utils/dateHelpers.js";
+} from "../utils/datehelpers.js";
 
 export const markComplete = async (req, res) => {
   try {
