@@ -1,6 +1,6 @@
 import Habit from "../models/Habit.js";
 import HabitLog from "../models/HabitLog.js";
-import AIInsight from "../models/AIInsights.js";
+import AIInsight from "../models/AIinsights.js";
 import { chatCompletion } from "../utils/AiService.js";
 
 // ---------- Helpers ----------
